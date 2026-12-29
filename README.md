@@ -1,118 +1,128 @@
 # Hi there! 👋 I'm Alghifari Rasyid Zola
 
-### AI Engineer • Software Engineer • Automation Enthusiast
+### AI & Automation Engineer | Full-Stack Developer
 
-I'm a **Computer Science graduate from Pertamina University (GPA 3.92/4.00)** with a strong interest in **AI Engineering, Automation, and Software Engineering**.
+I'm a **Computer Science graduate from Pertamina University (GPA 3.92/4.00)** and a **First-Ranked Graduate of my study program**, passionate about building intelligent software solutions through AI Engineering, Automation, and Full-Stack Development.
 
-I enjoy building **AI-driven applications, conversational systems, and workflow automation** by combining LLMs, RAG, databases, APIs, and modern web technologies.
+I enjoy turning complex problems into practical software solutions, combining **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), backend systems, APIs, and workflow automation**.
 
-My current focus includes:
-
-* 🤖 **AI Engineering & LLM Applications**
-* ⚙️ **AI Automation & Workflow Automation**
-* 💻 **Software Engineering & Full-Stack Development**
-* 🧠 **RAG & Knowledge-Based AI Systems**
-* 🔗 **Conversational AI & Communication Platforms**
+My interests lie at the intersection of AI and software engineering, particularly in building systems that make business processes smarter, more efficient, and scalable.
 
 ---
 
-## 🚀 What I Build
+## 🚀 What I Do
 
-I focus on building practical systems that connect **AI with real-world business workflows**.
+- 🤖 **AI Engineering** — LLM applications, RAG systems, AI agents, and intelligent assistants.
+- ⚙️ **Automation Engineering** — Workflow automation, business process automation, and system integration.
+- 💻 **Full-Stack Development** — Building scalable web applications, backend services, and APIs.
+- 🧠 **Knowledge-Based AI** — Document intelligence, semantic search, and context-aware retrieval.
+- 🔗 **System Integration** — Connecting AI, databases, APIs, and communication platforms into cohesive solutions.
 
-Some areas I've worked on:
+## 💡 Featured Projects
 
-* 🧠 **LLM & RAG Applications** — retrieval-augmented generation, knowledge bases, and AI assistants
-* 🤖 **Conversational AI** — customer service and communication automation
-* ⚙️ **Workflow Automation** — automated processes, orchestration, and business workflows
-* 💻 **Full-Stack Applications** — modern web applications and backend services
-* 📊 **Data & AI Pipelines** — data processing, retrieval, evaluation, and deployment
+### DIUK Solution
+**B2B AI Automation Platform**
 
-### Featured Projects
+Building an AI-powered automation platform for service-based businesses, combining conversational customer service, booking orchestration, and business workflow automation.
 
-**DIUK Solution**
-An AI-powered conversational commerce platform for service-based businesses, combining customer service automation, booking orchestration, CRM, and communication channels.
+**Focus:** Conversational AI, WhatsApp Business API, CRM, Workflow Automation, and Full-Stack Development.
 
-**VersionRAG**
-A version-aware RAG system for legal documents, designed to retrieve relevant information while considering document versions and changes over time.
+### VersionRAG
+**Version-Aware Retrieval-Augmented Generation**
 
-**Vrompt**
-A structured AI development tool that transforms guided project interviews into validated project specifications, PRDs, ERDs, prompts, and agent configuration files.
+A research project developed as my undergraduate thesis, addressing version changes in legal documents through a version-aware RAG architecture.
+
+Designed to improve document retrieval by considering relationships between document versions and changes over time.
+
+**Focus:** RAG, Semantic Search, Milvus, Neo4j, Information Retrieval, and RAG Evaluation.
+
+### Vrompt
+**AI-Powered Project Context Generator**
+
+Developing a structured AI development tool that transforms guided project interviews into validated project specifications, PRDs, ERDs, prompts, and AI agent configuration files.
+
+**Focus:** LLM Applications, Prompt Engineering, Structured Outputs, and Developer Tooling.
 
 ---
 
-## 💻 Tech Stack
+## 💼 Professional Experience
+
+**Fullstack Developer — PT Perta Life Insurance**
+
+Contributing to the modernization of MyPertaLife and internal enterprise applications through application redevelopment, technology migration, and backend service development.
+
+Key areas of involvement:
+- Modernizing existing application functionalities and workflows.
+- Developing backend services and API integrations.
+- Building and extending services using NestJS.
+- Performing application testing, debugging, and integration testing.
+- Supporting application improvements based on business requirements.
+
+---
+
+## 🛠️ Tech Stack
 
 ### AI, Machine Learning & LLM
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge\&logo=PyTorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge\&logo=TensorFlow\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge\&logo=php\&logoColor=white)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge\&logo=go\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### Web Development
+### Frontend & Backend Development
 
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge\&logo=next.js\&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge\&logo=laravel\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### Backend & Databases
+### Databases & AI Infrastructure
 
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge\&logo=go\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge\&logo=supabase\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge\&logo=redis\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
-### AI Infrastructure & Data
+### Automation, DevOps & Tools
 
-![Milvus](https://img.shields.io/badge/Milvus-%2300A1EA.svg?style=for-the-badge\&logo=milvus\&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-%23008CC1.svg?style=for-the-badge\&logo=neo4j\&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-%23000000.svg?style=for-the-badge\&logo=pinecone\&logoColor=white)
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge\&logo=docker\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge\&logo=n8n\&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Recognition
 
-* 🎓 **Bachelor's Degree in Computer Science** — Pertamina University, GPA **3.92/4.00**
-* 🏅 **APERTI BUMN Full Scholarship**
-* 🥈 **2nd Place & Excellence Award** — ASEAN Geospatial Challenge
-* 🤖 Built AI-driven applications involving **LLMs, RAG, automation, and conversational systems**
-* 📚 Developed **Version-Aware RAG for Legal Documents** as a thesis project
+- 🎓 **First-Ranked Graduate** — Computer Science, Pertamina University.
+- 🎓 **Bachelor's Degree in Computer Science** — GPA 3.92/4.00.
+- 🏅 **APERTI BUMN Full Scholarship Awardee** — 2022.
+- 🥈 **2nd Place & Excellence Award** — ASEAN Geospatial Challenge.
+- 🤖 **Finalist** — Samsung Innovation Campus Batch 5.
+- 🔬 **Undergraduate Research** — Developed Version-Aware RAG for Legal Documents.
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/alghifarirasyidzola)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge\&logo=Instagram\&logoColor=white)](https://instagram.com/agifrz)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge\&logo=YouTube\&logoColor=white)](https://www.youtube.com/@alghifarirasyidzola3500)
-[![Portfolio](https://img.shields.io/badge/Portfolio-alghifrz.me-black?style=for-the-badge\&logo=google-chrome\&logoColor=white)](https://alghifrz.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alghifarirasyidzola)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/agifrz)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@alghifarirasyidzola3500)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://alghifrz.vercel.app)
 
 ---
 
@@ -120,11 +130,11 @@ A structured AI development tool that transforms guided project interviews into 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alghifrz\&theme=dracula\&hide_border=false\&include_all_commits=true\&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alghifrz&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alghifrz\&theme=dracula\&hide_border=false)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alghifrz&theme=dracula&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alghifrz\&theme=dracula\&hide_border=false\&include_all_commits=true\&count_private=true\&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alghifrz&theme=dracula&hide_border=true&layout=compact&langs_count=8)
 
 </div>
 
@@ -132,8 +142,8 @@ A structured AI development tool that transforms guided project interviews into 
 
 <div align="center">
 
-### Thanks for visiting my profile! 🚀
+### Building intelligent systems. Automating possibilities. 🚀
 
-**Building AI-powered software, one system at a time.**
+*Turning ideas into practical software solutions.*
 
 </div>
