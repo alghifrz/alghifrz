@@ -134,7 +134,7 @@ Key areas of involvement:
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alghifrz&theme=dracula&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alghifrz&theme=dracula&hide_border=true&layout=compact&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alghifrz&layout=compact&theme=dracula&hide_border=true&langs_count=8)
 
 </div>
 
